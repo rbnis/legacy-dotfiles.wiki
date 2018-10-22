@@ -1,0 +1,1 @@
+Terminal color matching chart: https://i.stack.imgur.com/UQVe5.png
